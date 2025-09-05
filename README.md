@@ -10,14 +10,12 @@ The goal was to predict a game's descriptive tags (e.g., "Action," "RPG," "Indie
 
 All project files are organized into the following directories:
 
--   **/code:** Contains the Jupyter Notebooks for each model.
+-   **/src:** Contains the Jupyter Notebooks for each model.
     -   `videogame_genre_classifier_GMM.ipynb`
     -   `videogame_genre_classifier_NN.ipynb`
 -   **/docs:** Includes the project proposal and the final report.
-    -   `AML Final Project Proposal.pdf`
-    -   `Final Report-2-1.pdf`
--   **/presentation:** Contains the poster used for the project presentation.
-    -   `template_48x36.pptx`
+    -   `Project Report.pdf`
+    -   `Project Poster.pdf`
 
 ---
 
